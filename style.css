@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f7f9fc;
+}
+
+/* MENU */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    background: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+}
+
+/* HERO */
+.hero {
+    background: url("img/hero.jpg") center/cover;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-text {
+    background: rgba(0,0,0,0.4);
+    padding: 40px;
+    text-align: center;
+    color: white;
+}
+
+.buttons a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    background: white;
+    color: black;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+/* SECTIONS */
+.section {
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    gap: 40px;
+}
+
+.section img {
+    width: 40%;
+    border-radius: 10px;
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+.pastel-blue { background: #a8c7ff; }
+.pastel-green { background: #b8e0d2; }
+.pastel-pink { background: #f6c1cc; }
+.pastel-brown{ background: blanchedalmond;}
+
+.section h2 {
+    color: white;
+}
+
+/* PAGES */
+.page {
+    padding: 80px 10%;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+/* CONTACT */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+.contact-form button {
+    padding: 10px 20px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
